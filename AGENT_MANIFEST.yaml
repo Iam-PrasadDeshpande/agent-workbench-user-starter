@@ -1,0 +1,11 @@
+# Export the real manifest of a composed agent from My Workbench > My agents > Export manifest and place it here.
+name: Hello incident helper
+version: 0.1.0
+protocol: a2a
+runtime: container
+skills:
+  - id: search_incidents
+    risk: read_only
+data_access: read_only
+secrets: environment only; none in the repository
+license: MIT
